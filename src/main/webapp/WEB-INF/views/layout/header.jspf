@@ -1,0 +1,38 @@
+<%@ taglib prefix="c" uri="jakarta.tags.core" %>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>${pageTitle} | HMIS</title>
+    <link rel="stylesheet" href="${pageContext.request.contextPath}/assets/css/style.css">
+</head>
+<body>
+<div class="layout">
+    <aside class="sidebar">
+        <div class="brand">CityCare HMIS
+            <small>Hospital Information System</small>
+        </div>
+        <nav class="nav-list">
+            <a class="${currentPage eq 'dashboard' ? 'nav-link active' : 'nav-link'}" href="${pageContext.request.contextPath}/dashboard">Dashboard</a>
+            <a class="${currentPage eq 'patients' ? 'nav-link active' : 'nav-link'}" href="${pageContext.request.contextPath}/patients">Patients</a>
+            <a class="${currentPage eq 'doctors' ? 'nav-link active' : 'nav-link'}" href="${pageContext.request.contextPath}/doctors">Doctors</a>
+            <a class="${currentPage eq 'appointments' ? 'nav-link active' : 'nav-link'}" href="${pageContext.request.contextPath}/appointments">Appointments</a>
+            <a class="${currentPage eq 'billing' ? 'nav-link active' : 'nav-link'}" href="${pageContext.request.contextPath}/billing">Billing</a>
+            <a class="${currentPage eq 'inventory' ? 'nav-link active' : 'nav-link'}" href="${pageContext.request.contextPath}/inventory">Inventory</a>
+            <a class="${currentPage eq 'reports' ? 'nav-link active' : 'nav-link'}" href="${pageContext.request.contextPath}/reports">Reports</a>
+            <a class="nav-link" href="${pageContext.request.contextPath}/logout">Logout</a>
+        </nav>
+    </aside>
+
+    <main class="content">
+        <section class="topbar">
+            <div>
+                <div class="page-title">${pageTitle}</div>
+                <div class="page-subtitle">${pageSubtitle}</div>
+            </div>
+            <div>
+                <strong>${sessionScope.loggedInUser.fullName}</strong>
+                <div class="page-subtitle">${sessionScope.loggedInUser.role}</div>
+            </div>
+        </section>

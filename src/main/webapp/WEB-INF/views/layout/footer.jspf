@@ -1,0 +1,6 @@
+        <div class="footer-note">Designed for academic HMIS demonstration using JSP, Servlets, PostgreSQL and Tomcat 10.1.52</div>
+    </main>
+</div>
+<script src="${pageContext.request.contextPath}/assets/js/app.js"></script>
+</body>
+</html>
